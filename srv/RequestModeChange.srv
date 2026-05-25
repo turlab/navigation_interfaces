@@ -1,0 +1,6 @@
+uint8 target_mode
+string reason
+---
+bool accepted
+uint8 current_mode
+string status

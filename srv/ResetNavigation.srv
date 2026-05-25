@@ -1,0 +1,6 @@
+string reason
+bool clear_persistence
+---
+bool accepted
+uint8 current_mode
+string status
