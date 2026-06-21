@@ -49,6 +49,9 @@ geometry_msgs/Vector3 angular_rate_body_rad_s
 geometry_msgs/Vector3 accel_bias_body_m_s2
 geometry_msgs/Vector3 gyro_bias_body_rad_s
 
-float64 horizontal_protection_m
-float64 vertical_protection_m
+# Covariance-derived k-sigma uncertainty bounds. These are not integrity
+# protection levels unless a future integrity monitor explicitly defines the
+# monitored fault hypotheses and integrity-risk allocation.
+float64 horizontal_uncertainty_bound_m
+float64 vertical_uncertainty_bound_m
 float64[225] covariance
