@@ -17,6 +17,7 @@ uint32 QUALITY_DEGRADED=2
 uint32 QUALITY_FAULTED=4
 uint32 QUALITY_PREDICTED=8
 uint32 quality_flags
+bool dead_reckoned
 
 uint32 SENSOR_IMU_HEALTHY=1
 uint32 SENSOR_GNSS_HEALTHY=2
@@ -48,6 +49,9 @@ geometry_msgs/Vector3 angular_rate_body_rad_s
 geometry_msgs/Vector3 accel_bias_body_m_s2
 geometry_msgs/Vector3 gyro_bias_body_rad_s
 
-float64 horizontal_protection_m
-float64 vertical_protection_m
+# Covariance-derived k-sigma uncertainty bounds. These are not integrity
+# protection levels unless a future integrity monitor explicitly defines the
+# monitored fault hypotheses and integrity-risk allocation.
+float64 horizontal_uncertainty_bound_m
+float64 vertical_uncertainty_bound_m
 float64[225] covariance
